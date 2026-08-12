@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Private Clinic — Obstetrics Management
+Comment=Maternity Care · Antenatal Visits · Follow-ups
+Exec=sh -c 'cd "$(dirname "$0")" && exec ./start.sh' %k
+Icon=applications-science
+Terminal=true
+Categories=Medical;Office;
+StartupNotify=true
